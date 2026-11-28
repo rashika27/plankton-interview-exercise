@@ -6,7 +6,7 @@ A small quiz web app for children aged 8 to 10. Pick a quiz, type your name, ans
 - **Server:** Express 4, DynamoDB (local), `node:test`
 - **Tooling:** TypeScript, pnpm workspaces, ESLint, Prettier
 
-## Quick start (about 5 minutes)
+## Quick start (about 8 minutes)
 
 You need:
 
@@ -15,7 +15,7 @@ You need:
 - **Corepack**, which comes with Node
 
 ```bash
-corepack enable          # one time: gives you the pinned pnpm version
+corepack enable          # one time: gives you the pinned pnpm ver
 pnpm install             # install dependencies
 docker compose up -d     # start DynamoDB Local (use `podman compose up -d` with Podman)
 pnpm seed                # create the tables and load two quizzes
